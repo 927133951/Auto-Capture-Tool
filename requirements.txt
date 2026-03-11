@@ -1,0 +1,6 @@
+opencv-contrib-python
+PyQt5
+mss
+pywin32
+Pillow
+numpy

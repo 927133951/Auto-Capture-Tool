@@ -1,0 +1,8 @@
+{
+  "video_output_dir": "C:/Users/Administrator/Desktop/1/02",
+  "window_output_dir": "C:/Users/Administrator/Desktop/1/02",
+  "screen_output_dir": "C:/Users/Administrator/Desktop/1/02",
+  "video_interval": 30,
+  "window_interval": 1000,
+  "screen_interval": 1000
+}
